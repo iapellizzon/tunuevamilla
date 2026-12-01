@@ -334,6 +334,7 @@ html[data-theme="dark"] .theme-toggle .i-moon{display:none}
 .footer__mail:hover{color:var(--text-accent);text-decoration:underline;text-underline-offset:4px}
 .footer__ig{color:var(--text);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;transition:color .2s var(--ease),background-color .2s var(--ease)}
 .footer__ig:hover{color:var(--text-accent);background:var(--btn-ghost-hover)}
+.footer__ig + .footer__ig{margin-left:-18px}
 .footer__fine{flex-basis:100%;font-size:var(--fs-caption);color:var(--text-muted);line-height:1.5}
 
 /* ---------- Modal de contacto (IDs y clases de estado usados por script.js) ---------- */
@@ -474,6 +475,17 @@ html[data-theme="dark"] .theme-toggle .i-moon{display:none}
 
 .ofr-proof{padding-top:clamp(72px,10vw,112px);text-align:center}
 .ofr-proof__who{margin-top:16px;font-size:clamp(1.65rem,4.6vw,2.5rem);font-weight:700;line-height:1.15;letter-spacing:-.02em}
+.ofr-faq{padding-top:clamp(72px,10vw,112px)}
+.ofr-faq__title{margin-top:12px;font-size:clamp(1.65rem,4.6vw,2.5rem);font-weight:700;line-height:1.15;letter-spacing:-.02em}
+.ofr-faq__list{display:flex;flex-direction:column;gap:12px;margin-top:clamp(24px,4vw,36px)}
+.ofr-faq__item{border:1px solid rgb(255 255 255 / .12);border-radius:20px;background:rgb(255 255 255 / .05);transition:border-color .2s}
+.ofr-faq__item[open]{border-color:rgba(134,224,214,.35)}
+.ofr-faq__item summary{position:relative;display:block;padding:20px 56px 20px 24px;font-size:1.05rem;font-weight:600;line-height:1.4;cursor:pointer;list-style:none}
+.ofr-faq__item summary::-webkit-details-marker{display:none}
+.ofr-faq__item summary::after{content:"+";position:absolute;right:24px;top:50%;transform:translateY(-50%);font-size:1.5rem;font-weight:400;color:var(--aqua);transition:transform .2s}
+.ofr-faq__item[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.ofr-faq__item summary:focus-visible{outline:2px solid var(--aqua);outline-offset:2px;border-radius:20px}
+.ofr-faq__item p{margin:0;padding:0 24px 22px;max-width:70ch;font-size:1rem;line-height:1.6;color:rgb(255 255 255 / .85)}
 .ofr-close{display:flex;flex-direction:column;align-items:center;gap:20px;padding-top:clamp(72px,10vw,120px);padding-bottom:clamp(64px,9vw,96px);text-align:center}
 .ofr-close h2{max-width:18ch;font-size:clamp(2rem,5vw,3.25rem);font-weight:700;line-height:1.05;letter-spacing:-.03em}
 .ofr-close__lead{max-width:40ch;font-size:clamp(1.05rem,2vw,1.2rem);line-height:1.55;color:rgb(255 255 255 / .78)}

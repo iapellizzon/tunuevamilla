@@ -1,0 +1,5 @@
+# Tu Nueva Milla — todos los buscadores y asistentes de IA son bienvenidos
+User-agent: *
+Allow: /
+
+Sitemap: https://www.tunuevamilla.com/sitemap.xml

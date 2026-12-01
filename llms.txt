@@ -1,0 +1,25 @@
+# Tu Nueva Milla
+
+> Consultora de Rosario, Argentina, que ayuda a dueños y gerentes de pymes a entender y aplicar inteligencia artificial sin tecnicismos. Lema: "IA en criollo, sin humo".
+
+Tu Nueva Milla trabaja en tres etapas, llamadas "millas". Se puede arrancar en cualquiera:
+
+1. **Clase "IA en criollo"** (Milla 1, Entender): unas 2 horas para que dueños y equipo entiendan qué es la IA, cómo funciona y cómo se aplica al trabajo diario, con ejemplos del rubro. Presencial o remota, hasta 15 personas. Precio de lanzamiento: $500.000 (pesos argentinos), que se paga al terminar la clase. Sin costo de traslado en Rosario.
+2. **Diagnóstico** (Milla 2, Encontrar): entrevistas con los líderes de cada área para detectar tareas repetitivas y dónde la IA y la automatización ahorran trabajo. Termina en una propuesta que la empresa valida. A presupuestar.
+3. **Implementación** (Milla 3, Poner a andar): automatizaciones y asistentes de IA sobre las herramientas que la empresa ya usa, probados con el equipo y con capacitación. A presupuestar por proyecto.
+
+El fundador es Ignacio Pellizzón: pasó quince años en el periodismo y hoy lidera el área de tecnología de una empresa, donde construyó desde cero el ecosistema que automatiza buena parte de su operación. Su diferencial es traducir lo técnico al idioma de quien toma las decisiones.
+
+La clase ya se dio en ZLT (septiembre de 2026, 15 asistentes) y en Mate Justo.
+
+## Páginas
+
+- [Inicio](https://www.tunuevamilla.com/): qué es Tu Nueva Milla, cómo trabaja y quién está detrás.
+- [Lo que ofrecemos](https://www.tunuevamilla.com/lo-que-ofrecemos): servicios, precios, condiciones y preguntas frecuentes.
+- [Prompts](https://www.tunuevamilla.com/prompts/): prompts compartidos en charlas y notas de prensa.
+
+## Contacto
+
+- Email: hola@tunuevamilla.com
+- Instagram: https://www.instagram.com/tunuevamilla
+- LinkedIn: https://www.linkedin.com/company/tunuevamilla
