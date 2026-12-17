@@ -516,3 +516,38 @@ html[data-theme="dark"] .theme-toggle .i-moon{display:none}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .lift:hover,.tnm-ms--photo:hover .tnm-ms__bg,.shot:hover img,.tnm-portrait:hover img{transform:none}
 }
+
+/* ===== Foco gestión comercial (dic-2026) ===== */
+/* Qué resolvemos */
+.pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.pain{position:relative;padding:26px 24px 28px;border-radius:var(--radius-lg);background:var(--surface);border:1px solid color-mix(in srgb,var(--text) 10%,transparent);display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.pain::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:var(--aqua)}
+.pain--b::before{background:var(--blue)}
+.pain--c::before{background:var(--violet)}
+.pain--d::before{background:var(--grad-aurora)}
+.pain__tag{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--aqua)}
+.pain--b .pain__tag{color:var(--blue)}
+.pain--c .pain__tag,.pain--d .pain__tag{color:var(--violet)}
+.pain__q{font-size:1.12rem;font-weight:600;line-height:1.35;color:var(--text);text-wrap:pretty}
+.pain__a{color:var(--text-muted);line-height:1.55}
+.pains__foot{margin-top:28px;color:var(--text-muted);font-size:var(--fs-body-lg)}
+.miles__sub{color:var(--text-muted);font-size:var(--fs-body-lg);max-width:52ch}
+
+/* Tablero de ejemplo */
+.demo__lead{color:var(--text-muted);font-size:var(--fs-body-lg);max-width:62ch;line-height:1.6}
+.demo__frame{margin:0;padding:1.5px;border-radius:var(--radius-lg);background:var(--grad-aurora-diag);box-shadow:var(--shadow-card)}
+.demo__bar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#1b1a1f;border-radius:18.5px 18.5px 0 0}
+.demo__bar span{width:10px;height:10px;border-radius:50%;background:#3a3940}
+.demo__bar em{margin-left:10px;font-style:normal;font-size:.8rem;color:#a3a1ab}
+.demo__frame iframe{display:block;width:100%;height:clamp(560px,78vh,820px);border:0;background:#121114;border-radius:0 0 18.5px 18.5px}
+.demo__foot{margin-top:22px;display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between}
+.demo__note{color:var(--text-muted);font-size:var(--fs-small);max-width:60ch}
+.talks__meta a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
+.closing__lead{color:var(--text-muted);font-size:var(--fs-body-lg);max-width:46ch}
+/* Servicios: la clase como bloque aparte */
+.ofr-clase{margin-top:clamp(56px,8vw,88px);display:flex;flex-direction:column;gap:18px}
+.ofr-clase .ofr-faq__title{max-width:30ch}
+.ofr-miles--one{max-width:760px}
+@media (min-width:1100px){.ofr .ofr-miles.ofr-miles--one{grid-template-columns:minmax(0,1fr);max-width:760px}}
+.ofr .ofr-mile--clase .ofr-mile__head::after,.ofr .ofr-mile--clase::before{display:none}
+.ofr-card .ofr-list a{color:inherit;text-decoration:underline;text-underline-offset:3px}
