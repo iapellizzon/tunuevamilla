@@ -551,3 +551,5 @@ html[data-theme="dark"] .theme-toggle .i-moon{display:none}
 @media (min-width:1100px){.ofr .ofr-miles.ofr-miles--one{grid-template-columns:minmax(0,1fr);max-width:760px}}
 .ofr .ofr-mile--clase .ofr-mile__head::after,.ofr .ofr-mile--clase::before{display:none}
 .ofr-card .ofr-list a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.ofr-clase--top{margin-top:clamp(40px,6vw,64px)}
+.ofr-clase--top + .ofr-clase{margin-bottom:28px}
